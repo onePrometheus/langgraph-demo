@@ -1,0 +1,39 @@
+{
+  "name": "langgraph-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Espace de démonstration pour Langgraph",
+  "scripts": {
+    "build": "next build",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "uc:01": "tsx src/use-cases/01-basic-inference/index.ts",
+    "uc:02": "tsx src/use-cases/02-tool-calling/index.ts",
+    "uc:03": "tsx src/use-cases/03-short-term-memory/index.ts",
+    "uc:04": "tsx src/use-cases/04-streaming/index.ts",
+    "uc:05": "tsx src/use-cases/05-structured-output/index.ts",
+    "uc:06": "tsx src/use-cases/06-human-in-the-loop/index.ts",
+    "uc:07": "tsx src/use-cases/07-todo-list/index.ts",
+    "uc:08": "tsx src/use-cases/08-filesystem/index.ts",
+    "uc:09": "tsx src/use-cases/09-subagents/index.ts",
+    "uc:10": "tsx src/use-cases/10-mcp-tools/index.ts",
+    "uc:11": "tsx src/use-cases/11-acp/index.ts"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^2.15.0",
+    "@langchain/core": "^1.5.6",
+    "@langchain/langgraph": "^1.8.1",
+    "@langchain/mcp-adapters": "^2.0.3",
+    "@langchain/ollama": "^1.3.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "deepagents": "^1.17.3",
+    "langchain": "^1.6.12",
+    "next": "^15.3.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
